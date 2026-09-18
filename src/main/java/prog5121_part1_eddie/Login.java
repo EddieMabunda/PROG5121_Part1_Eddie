@@ -2,6 +2,7 @@
 package prog5121_part1_eddie;
 
 
+//Login class handles user registration and login validation
 public class Login {
     
      // Variables
@@ -23,12 +24,14 @@ public class Login {
     }
 
     // Check username
+    //Checks whether the username contains an underscore and is no more than 5 characters
     public boolean checkUserName() {
 
         return username.contains("_") && username.length() <= 5;
     }
 
     // Check password complexity
+    //Checks whether the password has capital letter, has number, special character and no more than 8 characters in length
     public boolean checkPasswordComplexity() {
 
         boolean hasCapitalLetter = false;
@@ -60,6 +63,7 @@ public class Login {
     }
 
     // Check cellphone number
+    // Checks whether the cellphone number has South African code
     public boolean checkCellPhoneNumber() {
 
         return cellPhoneNumber.matches("^\\+27\\d{9}$");
