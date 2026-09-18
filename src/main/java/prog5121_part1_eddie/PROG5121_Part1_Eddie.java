@@ -38,6 +38,7 @@ public class PROG5121_Part1_Eddie {
         );
 
         System.out.println();
+        System.out.println("Registration Result:");   
         System.out.println(user.registerUser());
 
         if (user.checkUserName()
