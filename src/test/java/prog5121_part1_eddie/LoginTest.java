@@ -5,10 +5,9 @@ import static org.junit.jupiter.api.Assertions.*;
 
 public class LoginTest {
 
-    // Test username correctly formatted
+    //
     @Test
     public void testUsernameCorrectlyFormatted() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -20,10 +19,8 @@ public class LoginTest {
         assertTrue(user.checkUserName());
     }
 
-    // Test username incorrectly formatted
     @Test
     public void testUsernameIncorrectlyFormatted() {
-
         Login user = new Login(
                 "eddie",
                 "Password1!",
@@ -35,10 +32,8 @@ public class LoginTest {
         assertFalse(user.checkUserName());
     }
 
-    // Test password meets complexity requirements
     @Test
     public void testPasswordMeetsComplexity() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -50,10 +45,8 @@ public class LoginTest {
         assertTrue(user.checkPasswordComplexity());
     }
 
-    // Test password does not meet complexity requirements
     @Test
     public void testPasswordDoesNotMeetComplexity() {
-
         Login user = new Login(
                 "kyl_1",
                 "password",
@@ -65,10 +58,8 @@ public class LoginTest {
         assertFalse(user.checkPasswordComplexity());
     }
 
-    // Test cellphone number correctly formatted
     @Test
     public void testCellPhoneCorrectlyFormatted() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -80,10 +71,8 @@ public class LoginTest {
         assertTrue(user.checkCellPhoneNumber());
     }
 
-    // Test cellphone number incorrectly formatted
     @Test
     public void testCellPhoneIncorrectlyFormatted() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -95,10 +84,8 @@ public class LoginTest {
         assertFalse(user.checkCellPhoneNumber());
     }
 
-    // Test successful login
     @Test
     public void testLoginSuccessful() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -107,15 +94,11 @@ public class LoginTest {
                 "Mabunda"
         );
 
-        assertTrue(
-                user.loginUser("kyl_1", "Password1!")
-        );
+        assertTrue(user.loginUser("kyl_1", "Password1!"));
     }
 
-    // Test failed login
     @Test
     public void testLoginFailed() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -124,15 +107,11 @@ public class LoginTest {
                 "Mabunda"
         );
 
-        assertFalse(
-                user.loginUser("wrong", "wrong")
-        );
+        assertFalse(user.loginUser("wrong", "wrong"));
     }
 
-    // Test successful registration message
     @Test
     public void testSuccessfulRegistrationMessage() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -147,10 +126,8 @@ public class LoginTest {
         );
     }
 
-    // Test successful login message
     @Test
     public void testSuccessfulLoginMessage() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
@@ -165,10 +142,8 @@ public class LoginTest {
         );
     }
 
-    // Test failed login message
     @Test
     public void testFailedLoginMessage() {
-
         Login user = new Login(
                 "kyl_1",
                 "Password1!",
